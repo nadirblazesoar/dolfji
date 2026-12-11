@@ -1,0 +1,31 @@
+{
+  "name": "rebase-absorb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Uniswap v4 hook that turns a pool into a constant-product AMM whose reserves are real tokens held at the hook's own address, so rebasing, dividend-paying and fee-on-transfer tokens keep working. Liquidity providers hold ERC-20 shares. Unaudited.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/rebase-absorb.git"
+  },
+  "homepage": "https://rebase-absorb.pages.dev",
+  "keywords": [
+    "uniswap",
+    "uniswap-v4",
+    "uniswap-v4-hooks",
+    "uniswap-hooks",
+    "hooks",
+    "amm",
+    "solidity",
+    "defi",
+    "liquidity",
+    "rebasing-tokens",
+    "fee-on-transfer",
+    "foundry"
+  ],
+  "scripts": {
+    "build": "node web/build.mjs",
+    "contracts:build": "forge build",
+    "contracts:test": "forge test"
+  }
+}
